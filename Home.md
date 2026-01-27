@@ -1,8 +1,4 @@
-## v1.0.0 Release
-
-Taken from the wiki homepage.
-
-### Monad Marvels
+## Monad Marvels
 
 Wrap C# values and objects in a variety of monads:
 
@@ -14,7 +10,7 @@ Underlying all those types is `IUnion<T>` - the base interface that all the mona
 
 This enables a functional style where pure functions can be joined / linked together to compose more complex functions, using extension methods like `.Map()` and `.Bind()`.
 
-### Linq Loveliness
+## Linq Loveliness
 
 Where `Maybe<T>` and `Result<T>` really shine is when you get into Linq syntax, which enables a sequence of operations to be joined together - as soon as one fails the others are short-circuited, saving CPU cycles.  For example:
 
